@@ -1,0 +1,72 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+
+.container1{
+  
+    
+    width: 100%;
+    height: 90px;
+    border: 2px solid orange;
+}
+
+
+
+
+
+.nav-page{
+    display: flex;
+    float: right;
+    gap: 40px;
+    margin-right: 50px;
+  
+    
+    
+}
+
+li{
+   list-style: none;
+   text-decoration: none;
+   border: 2px solid orange;
+   padding: 7px;
+  
+   
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+
+
+.container2{
+    
+    height: 60vh;
+    border: 2px solid orange;
+    text-align: center ;
+}
+
+.container3{
+    
+    height: 60vh;
+    border: 2px solid orange;
+    text-align: center ;
+}
+
+.container4{
+    
+    height: 60vh;
+    border: 2px solid orange;
+    text-align: center ;
+}
+
+h3{
+       border: 2px solid orange;
+      
+        height: 40px;
+        text-align: center;
+}
